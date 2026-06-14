@@ -1,36 +1,207 @@
-# Official HDO Box Repository  
-This is the official repository for the HDO Box, not for HDO Pro.
+# 🎬 HDO Box Archive
 
-**- HDO Box is different from HDO Pro and not connected in any way.**
+> Official HDO Box application information, notes, historical references, installation guides, and community resources.
 
-## Features
-- **Vast Content Library**: Movies and TV shows across various genres and languages.
-- **High-Quality Streaming**: Enjoy content up to 4K resolution.
-- **Native Player**: Built-in player with playback controls and Picture-in-Picture mode.
-- **Offline Viewing**: Download movies and TV series for offline use.
-- **User-Friendly Interface**: Intuitive and responsive design.
+[![Status](https://img.shields.io/badge/Status-Reference-blue)](#)
+[![Android](https://img.shields.io/badge/Android-Supported-green)](#)
+[![TV](https://img.shields.io/badge/Android_TV-Supported-orange)](#)
+[![Community](https://img.shields.io/badge/HDO_PRO-Independent-red)](#)
 
-## Installation Guide
+---
 
-### For Android Devices
-1. Enable **Unknown Sources** in `Settings` > `Security`.
-2. Download the APK from [hdo.app/tv](https://hdo.app/tv).
-3. Install the APK.
+# 📌 About This Repository
 
-### For Firestick/Fire TV
-1. Install the **Downloader** app.
-2. Enable **Apps from Unknown Sources** in `Settings` > `My Fire TV` > `Developer Options`.
-3. Open **Downloader**, go to `hdo.app/tv`, and install the APK.
+This repository is maintained by the HDO PRO community for informational, archival, and historical reference purposes only.
 
-### For Android TV
-1. Enable **Unknown Sources** in `Settings` > `Security & Restrictions`.
-2. Download the APK from [hdo.app/tv](https://hdo.app/tv).
-3. Install the APK.
+**This is NOT an official HDO Box repository.**
 
-## Important Notes
-- **HDO Box** is different from **HDO Pro** and not connected in any way.
+The goal of this repository is to preserve publicly available information, installation guides, version history, official resources, and community knowledge related to HDO Box.
 
-## License
-Information about the license for the official HDO Box.
+---
 
-**- HDO Box is different from HDO Pro and not connected in any way.**
+# ⚠️ Important Notice
+
+**HDO Box is different from HDO PRO and is not connected in any way.**
+
+HDO PRO is an independent community project and is not affiliated with, associated with, endorsed by, sponsored by, or connected to:
+
+* HDO Box
+* HDO TV
+* ON Player
+* Drama Player
+* Any official HDO Box developers
+
+---
+
+# 🎬 What Is HDO Box?
+
+HDO Box is an Android-based entertainment application designed for phones, tablets, Android TV devices, Fire TV devices, and compatible Android-based platforms. Publicly available information describes it as offering movies and television content through a mobile-friendly and TV-friendly interface.
+
+Official guides and documentation focus on:
+
+* Android phones
+* Android tablets
+* Android TV
+* Firestick
+* Fire TV
+* Android emulators on PC
+
+---
+
+# ✨ Reported Features
+
+Features commonly associated with HDO Box include:
+
+* Large movie and TV show library
+* Android and Android TV support
+* Fire TV and Firestick support
+* Built-in playback functionality
+* Subtitle support
+* Picture-in-Picture support
+* Multiple streaming sources
+* HD and 4K playback options
+* Download support for offline viewing
+* Watchlists and favorites
+* Remote-friendly TV interface
+* Frequent updates
+
+These features are described across official guides and community documentation.
+
+---
+
+# 📥 Official Installation Information
+
+## Android Devices
+
+1. Enable installation from unknown sources if required.
+2. Visit the official website.
+3. Download the latest Android APK.
+4. Install and launch the application.
+
+Official installation information is provided through HDO Box resources.
+
+---
+
+## Android TV & Fire TV
+
+1. Install the Downloader application.
+2. Enable developer or unknown source settings.
+3. Visit:
+
+https://hdo.app/tv
+
+or use Downloader Code:
+
+795281
+
+4. Download and install the TV version.
+
+Official TV installation instructions reference both the website and Downloader code.
+
+---
+
+# 🌐 Official Resources
+
+## Main Website
+
+https://hdo.app
+
+## TV Installation
+
+https://hdo.app/tv
+
+## About HDO Box
+
+https://hdoapp.com/about-us
+
+---
+
+# 📱 Supported Platforms
+
+Reported support includes:
+
+* Android Phones
+* Android Tablets
+* Android TV
+* Google TV
+* Firestick
+* Fire TV
+* Android TV Boxes
+* Windows (via Android emulators)
+
+Some community discussions note that non-Android platforms such as VIDAA OS televisions may not be supported.
+
+---
+
+# 📚 Related Applications
+
+The HDO Box ecosystem has historically been associated with several companion applications including:
+
+* ON Player
+* Drama Player
+* HDO TV
+
+Community discussions frequently reference these applications when discussing playback and compatibility.
+
+---
+
+# 📝 Community Notes
+
+Community reports indicate that HDO Box has undergone multiple updates and infrastructure changes over time. Users frequently discuss Android compatibility, player requirements, TV installation methods, and version differences across various devices.
+
+Because information changes frequently, some archived versions, installer links, and companion applications may no longer be available.
+
+---
+
+# 🔍 Archive Resources
+
+### APK Archives
+
+* APKMirror
+* APKPure
+* Uptodown
+* APKCombo
+* AppBrain
+
+### Suggested Searches
+
+* HDO Box APK
+* HDO APK
+* HDO Box Android
+* HDO Box TV
+* HDO Box Firestick
+* HDO Box Archive
+
+---
+
+# ⚠️ Disclaimer
+
+This repository:
+
+* Does NOT host APK files
+* Does NOT distribute software
+* Does NOT provide streaming content
+* Does NOT mirror downloads
+* Does NOT provide media files
+
+All trademarks, logos, application names, and copyrights belong to their respective owners.
+
+This repository exists solely for:
+
+* Documentation
+* Historical preservation
+* Community notes
+* Research
+* Reference purposes
+
+---
+
+# 🎬 HDO PRO Community Notice
+
+This repository is maintained by the HDO PRO community.
+
+It serves only as a memory archive, documentation project, and reference index.
+
+**HDO Box, HDO TV, ON Player, and Drama Player are separate projects and are not affiliated with HDO PRO in any way.**
+
+For official HDO Box information, updates, and downloads, users should refer to official HDO Box resources.
